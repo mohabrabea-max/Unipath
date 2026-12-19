@@ -40,24 +40,63 @@
 
 ## Screenshots
 
-> _App screenshots are coming soon. Add images inside `assets/screenshots/` and uncomment the table below._
+### Student App
 
-<!--
-<div align="center">
-  <table>
-    <tr>
-      <td align="center"><strong>Campus Map &amp; Routing</strong></td>
-      <td align="center"><strong>Agenda &amp; Courses</strong></td>
-      <td align="center"><strong>Alerts &amp; Schedule</strong></td>
-    </tr>
-    <tr>
-      <td><img src="assets/screenshots/map.png" alt="Unipath Campus Map" width="240" /></td>
-      <td><img src="assets/screenshots/agenda.png" alt="Unipath Agenda" width="240" /></td>
-      <td><img src="assets/screenshots/notifications.png" alt="Unipath Notifications" width="240" /></td>
-    </tr>
-  </table>
-</div>
--->
+<p align="center">
+  <img src="assets/screenshots/01_authentication.png" alt="Authentication &amp; Onboarding" width="100%" />
+</p>
+
+**Authentication & Onboarding**: Secure email login, student sign-up with academic group selection, and instant email-based password recovery.
+
+<p align="center">
+  <img src="assets/screenshots/02_map_navigation.png" alt="Shortest-Path Indoor Navigation" width="100%" />
+</p>
+
+**Shortest-Path Indoor Navigation**: Interactive multi-floor vector campus map with instant QR code location pinning, turn-by-turn shortest-path routing, and live room status &amp; schedules.
+
+<p align="center">
+  <img src="assets/screenshots/03_map_explorer.png" alt="4-Floor Map Explorer &amp; Nearest Essentials" width="100%" />
+</p>
+
+**4-Floor Map Explorer & Nearest Essentials**: Complete 4-floor blueprint with portrait and landscape layouts, a color-coded room legend (Lecture Halls, Sections, Labs, Library, Administrative), and one-tap shortcuts to the nearest restroom, stairs, or door.
+
+<p align="center">
+  <img src="assets/screenshots/04_agenda.png" alt="Unified Campus Agenda" width="100%" />
+</p>
+
+**Unified Campus Agenda**: Browse student communities, academic courses (lectures, sections, and labs), and campus events—with one-tap map directions straight from any course session details dialog.
+
+<p align="center">
+  <img src="assets/screenshots/05_notifications.png" alt="Real-Time Alerts &amp; Schedule Feed" width="100%" />
+</p>
+
+**Real-Time Alerts & Schedule Feed**: Dedicated tabs for your daily schedule feed, live room/time changes and session cancellations (showing old → new hall transitions), and active maintenance alerts across floors.
+
+<p align="center">
+  <img src="assets/screenshots/06_follow_ups.png" alt="Personal Follow-Ups" width="100%" />
+</p>
+
+**Personal Follow-Ups**: One-tap favorite tracking to keep followed communities, courses, and upcoming events organized in one dedicated hub.
+
+<p align="center">
+  <img src="assets/screenshots/07_profile_settings.png" alt="Profile, Timetable PDF &amp; Bilingual Settings" width="100%" />
+</p>
+
+**Profile, Timetable PDF & Bilingual Settings**: Student profile with academic group switching and instant study timetable PDF download/preview, plus full English &amp; Arabic (RTL) switching, 24-hour format toggle, and account controls.
+
+### Unipath Admin (Companion App)
+
+<p align="center">
+  <img src="assets/screenshots/08_admin_map_actions.png" alt="Live Map Nodes &amp; Quick Publishing" width="100%" />
+</p>
+
+**Live Map Nodes & Quick Publishing**: Companion admin map for monitoring floor nodes and maintenance closures, paired with a quick-create menu to add exams, courses, events, communities, groups, or upload group schedule PDFs.
+
+<p align="center">
+  <img src="assets/screenshots/09_admin_management.png" alt="Academic CRUD Dashboard" width="100%" />
+</p>
+
+**Academic CRUD Dashboard**: Full management dashboard for student groups and multi-session courses with real-time search, group filtering, and quick edit/delete controls.
 
 ---
 
