@@ -42,59 +42,41 @@
 
 ### Student App
 
-<p align="center">
-  <img src="assets/screenshots/01_authentication.png" alt="Authentication &amp; Onboarding" width="100%" />
-</p>
+<img width="1920" height="1080" alt="Authentication &amp; Onboarding" src="https://github.com/user-attachments/assets/486aa6d9-8a26-4cfd-81ba-2dd569f763b6" />
 
 **Authentication & Onboarding**: Secure email login, student sign-up with academic group selection, and instant email-based password recovery.
 
-<p align="center">
-  <img src="assets/screenshots/02_map_navigation.png" alt="Shortest-Path Indoor Navigation" width="100%" />
-</p>
+<img width="1920" height="1080" alt="Shortest-Path Indoor Navigation" src="https://github.com/user-attachments/assets/5eff637d-d033-4558-bde9-841db72ac19f" />
 
 **Shortest-Path Indoor Navigation**: Interactive multi-floor vector campus map with instant QR code location pinning, turn-by-turn shortest-path routing, and live room status &amp; schedules.
 
-<p align="center">
-  <img src="assets/screenshots/03_map_explorer.png" alt="4-Floor Map Explorer &amp; Nearest Essentials" width="100%" />
-</p>
+<img width="1920" height="1080" alt="4-Floor Map Explorer &amp; Nearest Essentials" src="https://github.com/user-attachments/assets/23c6b835-86da-4ab5-9738-1eea16b26817" />
 
 **4-Floor Map Explorer & Nearest Essentials**: Complete 4-floor blueprint with portrait and landscape layouts, a color-coded room legend (Lecture Halls, Sections, Labs, Library, Administrative), and one-tap shortcuts to the nearest restroom, stairs, or door.
 
-<p align="center">
-  <img src="assets/screenshots/04_agenda.png" alt="Unified Campus Agenda" width="100%" />
-</p>
+<img width="1920" height="1080" alt="Unified Campus Agenda" src="https://github.com/user-attachments/assets/fae5b4e4-0217-4d6a-8e15-295b63ff36ee" />
 
 **Unified Campus Agenda**: Browse student communities, academic courses (lectures, sections, and labs), and campus events—with one-tap map directions straight from any course session details dialog.
 
-<p align="center">
-  <img src="assets/screenshots/05_notifications.png" alt="Real-Time Alerts &amp; Schedule Feed" width="100%" />
-</p>
+<img width="1920" height="1080" alt="Real-Time Alerts &amp; Schedule Feed" src="https://github.com/user-attachments/assets/c274cb33-00cb-4f70-b03b-c73e8d908664" />
 
 **Real-Time Alerts & Schedule Feed**: Dedicated tabs for your daily schedule feed, live room/time changes and session cancellations (showing old → new hall transitions), and active maintenance alerts across floors.
 
-<p align="center">
-  <img src="assets/screenshots/06_follow_ups.png" alt="Personal Follow-Ups" width="100%" />
-</p>
+<img width="1920" height="1080" alt="Personal Follow-Ups" src="https://github.com/user-attachments/assets/31d7128b-9757-4b39-ad09-65f1118d5a0c" />
 
 **Personal Follow-Ups**: One-tap favorite tracking to keep followed communities, courses, and upcoming events organized in one dedicated hub.
 
-<p align="center">
-  <img src="assets/screenshots/07_profile_settings.png" alt="Profile, Timetable PDF &amp; Bilingual Settings" width="100%" />
-</p>
+<img width="1920" height="1080" alt="Profile, Timetable PDF &amp; Bilingual Settings" src="https://github.com/user-attachments/assets/494a9e09-18f9-450e-bd48-c5c506857129" />
 
 **Profile, Timetable PDF & Bilingual Settings**: Student profile with academic group switching and instant study timetable PDF download/preview, plus full English &amp; Arabic (RTL) switching, 24-hour format toggle, and account controls.
 
 ### Unipath Admin (Companion App)
 
-<p align="center">
-  <img src="assets/screenshots/08_admin_map_actions.png" alt="Live Map Nodes &amp; Quick Publishing" width="100%" />
-</p>
+<img width="1920" height="1080" alt="Live Map Nodes &amp; Quick Publishing" src="https://github.com/user-attachments/assets/c3a86477-18a2-43ef-9a1d-d3e3d4e984fd" />
 
 **Live Map Nodes & Quick Publishing**: Companion admin map for monitoring floor nodes and maintenance closures, paired with a quick-create menu to add exams, courses, events, communities, groups, or upload group schedule PDFs.
 
-<p align="center">
-  <img src="assets/screenshots/09_admin_management.png" alt="Academic CRUD Dashboard" width="100%" />
-</p>
+<img width="1920" height="1080" alt="Academic CRUD Dashboard" src="https://github.com/user-attachments/assets/1f968b59-ebf6-4c77-805a-ae547e54bea6" />
 
 **Academic CRUD Dashboard**: Full management dashboard for student groups and multi-session courses with real-time search, group filtering, and quick edit/delete controls.
 
